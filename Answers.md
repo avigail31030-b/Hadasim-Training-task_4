@@ -28,3 +28,7 @@ There are size limitations in object storage, but they are very high compared to
 - MinIO
 - Ceph
 - Wasabi
+
+## Versioning
+
+n object storage, every update results in the deletion of the previous object and the upload of a new object. If versioning is enabled, updating a specific object preserves the previous version. We still see only a single object, but behind the scenes the older version is retained. If versioning is not enabled, updating an object deletes the previous object and replaces it with a new one without keeping any version history.
